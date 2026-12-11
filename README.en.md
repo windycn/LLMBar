@@ -1,5 +1,7 @@
 # LLMBar · AI Quotas and Token Usage in the Mac Menu Bar
 
+> Look up for quotas. Look back on your AI milestones.
+
 Before starting a long task, glance at your remaining Codex quota, Antigravity reset time, or today’s WorkBuddy and Doubao credit spending. Afterward, follow your token usage through the day. The **Honors System** turns those records into badges, titles, and monthly and annual recaps.
 
 **[Download LLMBar](https://github.com/windycn/LLMBar/releases)** · **[User guide (Chinese PDF)](docs/LLMBar-User-Guide-zh-CN.pdf)** · [Release notes](CHANGELOG.md) · [简体中文](README.md)
@@ -14,12 +16,33 @@ Before starting a long task, glance at your remaining Codex quota, Antigravity r
 
 Supported apps include **OpenAI Codex, Google Antigravity, Tencent WorkBuddy, Doubao, and Doubao Work**. Available quotas and usage details vary by app.
 
+### Menu bar styles and hover cards
+
+Choose a **progress bar**, **dual percentages**, or a **semicircular gauge**. Dual percentages are available for compatible accounts with both 5-hour and 7-day quota windows.
+
+<p align="center"><img src="media/menu-styles.png" width="530" alt="Progress bar, dual percentages, and semicircular gauge in the Mac menu bar"></p>
+
+Hover over an account for quota, reset times, speed, and usage. Hover over the Honors badge for featured collectibles and recent awards.
+
+<p align="center"><a href="media/menu-hover.png"><img src="media/menu-hover.png" width="580" alt="Account hover card and Honors hover card beneath the menu bar"></a></p>
+
 ### Hover over a seven-day quota bar
 
 On the dashboard, hover over the colored bar in a **Codex or Antigravity seven-day quota** row. The tooltip uses your current cycle’s consumption rate to estimate when the quota might run out or whether it should last until reset. When enough recent history is available, it also gives a **14-day trend** estimate for comparison. WorkBuddy and Doubao credit bars show balance progress.
 
 <p align="center">
   <a href="media/quota-forecast.png"><img src="media/quota-forecast.png" width="560" alt="Hovering over Codex’s seven-day quota shows current-cycle and 14-day forecasts"></a>
+</p>
+
+## WorkBuddy account syncing and daily check-ins
+
+With two WorkBuddy accounts in LLMBar, click the sync icon next to the WorkBuddy heading. Choose the source and destination, then select conversations, memories, or both. The destination's existing conversations and memories are kept. You can also enable sync when switching accounts.
+
+Use the account's **…** menu to enable daily automatic check-ins. LLMBar must be running for it to check in, and the account row shows the result and any confirmed reward.
+
+<p align="center">
+  <a href="media/workbuddy-sync.png"><img src="media/workbuddy-sync.png" width="48%" alt="WorkBuddy dialog for choosing source, destination, and sync scope"></a>
+  <a href="media/workbuddy-checkin.png"><img src="media/workbuddy-checkin.png" width="48%" alt="WorkBuddy account showing a successful daily check-in and reward"></a>
 </p>
 
 ## Honors System
@@ -30,6 +53,14 @@ On the dashboard, hover over the colored bar in a **Codex or Antigravity seven-d
 </p>
 
 Collect badges and equip titles in the **Honors Gallery**. **Monthly and annual recaps** trace active days, usage peaks, and favorite apps. Export the annual recap as a GIF or an MP4 with music.
+
+Hover over a featured badge to see its front, edge, and engraved reverse.
+
+<p align="center">
+  <img src="media/badge-deepseek.gif" width="30%" alt="DeepSeek badge rotation">
+  <img src="media/badge-antigravity.gif" width="30%" alt="Antigravity badge rotation">
+  <img src="media/badge-codex.gif" width="30%" alt="Codex badge rotation">
+</p>
 
 ### Share a badge
 

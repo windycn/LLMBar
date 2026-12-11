@@ -1,5 +1,7 @@
 # LLMBar · Mac 菜单栏里的 AI 用量与额度
 
+> 抬头看额度，回头看足迹。
+
 准备开一个长任务时，抬头看看 Codex 还剩多少、Antigravity 何时重置，或者 WorkBuddy 和豆包今天花了多少积分。任务做完，再沿着当天的 Token 曲线回看用量。到了月底和年末，**荣誉系统**会把这些记录整理成徽章、称号和可以翻阅的回顾。
 
 **[下载 LLMBar](https://github.com/windycn/LLMBar/releases)** · **[中文使用手册（PDF）](docs/LLMBar-User-Guide-zh-CN.pdf)** · [版本记录](CHANGELOG.md) · [English](README.en.md)
@@ -19,12 +21,33 @@
 | 腾讯 WorkBuddy | 积分余额、扣费明细和本机模型用量 |
 | 豆包（Doubao）和豆包工作（Doubao Work） | 积分余额、扣费明细和账号提供的工作额度 |
 
+### 菜单栏样式与悬停卡片
+
+可为账号选择**进度条、双百分比或半圆环**。同时提供匹配的 5 小时和 7 天额度窗口时，可以用双百分比一起看。
+
+<p align="center"><img src="media/menu-styles.png" width="530" alt="菜单栏账号图标的进度条、双百分比和半圆环三种样式"></p>
+
+把鼠标停在菜单栏账号上，可看额度、重置时间、速度和用量；停在荣誉徽章上，则会看到收藏进度、精选展示和最近获得的徽章。
+
+<p align="center"><a href="media/menu-hover.png"><img src="media/menu-hover.png" width="580" alt="菜单栏下方的账号悬停卡与荣誉悬停卡"></a></p>
+
 ### 把鼠标停在「7 天」额度条上
 
 在主页找到 **Codex 或 Antigravity** 的「7 天」一行，把鼠标停在彩色进度条上。气泡会按**本周期的消耗速度**估算是能用到重置，还是可能在某个时段用完。近期记录足够时，还会显示一条**近 14 天趋势**的预测，方便对照。WorkBuddy 和豆包的积分条显示余额进度。
 
 <p align="center">
   <a href="media/quota-forecast.png"><img src="media/quota-forecast.png" width="560" alt="在 Codex 的 7 天额度条上悬停，气泡并列显示本周期与近 14 天预测"></a>
+</p>
+
+## WorkBuddy 对话同步和每日签到
+
+添加两个 WorkBuddy 账号后，点标题旁的同步图标，选定来源、目标以及要同步的范围，可选对话、记忆或两者。同步会保留目标账号原有内容。也可以为目标账号开启「切换时同步对话和记忆」。
+
+在账号右侧的「…」菜单开启「每日自动签到」。LLMBar 运行时会执行签到，在账号行显示签到结果与已确认的奖励。
+
+<p align="center">
+  <a href="media/workbuddy-sync.png"><img src="media/workbuddy-sync.png" width="48%" alt="WorkBuddy 同步窗口，可选来源、目标和同步范围"></a>
+  <a href="media/workbuddy-checkin.png"><img src="media/workbuddy-checkin.png" width="48%" alt="WorkBuddy 每日签到成功与积分奖励"></a>
 </p>
 
 ## 荣誉系统
@@ -37,6 +60,14 @@
 </p>
 
 **荣誉展厅**收藏徽章、佩戴称号。**月度与年度回顾**记录活跃日、用量峰值和常用应用，年度总结可导出 GIF 或配乐 MP4。
+
+把鼠标移到精选徽章上，能看到它转过侧边，再露出背面铭文。
+
+<p align="center">
+  <img src="media/badge-deepseek.gif" width="30%" alt="DeepSeek 徽章旋转">
+  <img src="media/badge-antigravity.gif" width="30%" alt="Antigravity 初见徽章旋转">
+  <img src="media/badge-codex.gif" width="30%" alt="Codex 初见徽章旋转">
+</p>
 
 ### 把喜欢的徽章做成分享图
 
