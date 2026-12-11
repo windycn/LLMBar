@@ -2,19 +2,17 @@
 
 > Look up for quotas. Look back on your AI milestones.
 
-Before starting a long task, glance at your remaining Codex quota, Antigravity reset time, or today’s WorkBuddy and Doubao credit spending. Afterward, follow your token usage through the day. The **Honors System** turns those records into badges, titles, and monthly and annual recaps.
+Will your Codex quota last through the next task? LLMBar puts the balance in your Mac menu bar. Hover to see when it resets, or open the panel to check Antigravity, WorkBuddy and Doubao alongside it.
+
+The little badge beside the app name keeps a different kind of record. Open the **Honors System** to find the first tool you tried, or flip through your year to see which day you used it most.
 
 **[Download LLMBar](https://github.com/windycn/LLMBar/releases)** · **[User guide (Chinese PDF)](docs/LLMBar-User-Guide-zh-CN.pdf)** · [Release notes](CHANGELOG.md) · [简体中文](README.md)
 
 <img src="media/dashboard.png" alt="Light and dark Liquid Glass dashboards showing quotas and reset times" width="880">
 
-## At a glance
+## What’s in the menu bar?
 
-- **Check quotas.** Pin the accounts you use most, hover for details, and check [weekly quota forecasts](#hover-over-a-seven-day-quota-bar) for Codex and Antigravity.
-- **Explore token usage.** Break it down by app, model, and date, or watch live output speed.
-- **Manage accounts and alerts.** Switch supported client accounts, configure macOS or [Bark notifications](#send-alerts-to-your-iphone-with-bark), and mute them for six hours from the dashboard.
-
-Supported apps include **OpenAI Codex, Google Antigravity, Tencent WorkBuddy, Doubao, and Doubao Work**. Available quotas and usage details vary by app.
+Pin the accounts you check most and leave the rest in the panel. Codex and Antigravity show quota windows. WorkBuddy and Doubao show credits. Click the speed reading to see how fast replies have been arriving, or click the token total to explore usage by app, model and date.
 
 ### Menu bar styles and hover cards
 
@@ -36,7 +34,7 @@ On the dashboard, hover over the colored bar in a **Codex or Antigravity seven-d
 
 ## WorkBuddy account syncing and daily check-ins
 
-With two WorkBuddy accounts in LLMBar, click the sync icon next to the WorkBuddy heading. Choose the source and destination, then select conversations, memories, or both. The destination's existing conversations and memories are kept. You can also enable sync when switching accounts.
+To pick up a conversation on another account, quit WorkBuddy, then click the sync icon next to the WorkBuddy heading. Choose the source and destination, then select conversations, memories, or both. The destination's existing conversations and memories are kept. You can also enable sync when switching accounts.
 
 Use the account's **…** menu to enable daily automatic check-ins. LLMBar must be running for it to check in, and the account row shows the result and any confirmed reward.
 
