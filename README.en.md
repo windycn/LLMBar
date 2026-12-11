@@ -11,6 +11,8 @@ A macOS menu bar app for checking quotas, credits, and usage across Codex, Antig
 
 ## Download and install
 
+The first installer is being prepared and will appear on the Releases page once published.
+
 LLMBar requires **a Mac with Apple silicon running macOS 15 or later**. Open [Releases](https://github.com/windycn/LLMBar/releases) and select the `LLMBar-…-arm64.pkg` installer under **Assets**. The same page provides the Chinese user guide and SHA-256 checksums.
 
 1. When upgrading, quit LLMBar from the dashboard and close the Honors Gallery.

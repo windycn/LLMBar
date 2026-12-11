@@ -11,6 +11,8 @@
 
 ## 下载与安装
 
+首个安装包正在准备发布。公开后会出现在 Releases 页面。
+
 需要 **Apple 芯片 Mac 和 macOS 15 或更新版本**。在 [Releases](https://github.com/windycn/LLMBar/releases) 打开要安装的版本，从 **Assets** 选择 `LLMBar-…-arm64.pkg`。同页可下载中文使用帮助和 SHA-256 校验文件。
 
 1. 升级前，从 LLMBar 主面板底部退出应用，并关闭荣誉展厅。
