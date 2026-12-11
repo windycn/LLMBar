@@ -97,9 +97,11 @@ These three shortcuts are at the bottom of the dashboard. Hover over any of them
 
 ## Download and install
 
-Requires **Apple silicon and macOS 15 or later**. The first installer will appear under **Assets** on [GitHub Releases](https://github.com/windycn/LLMBar/releases) once published. Open the `LLMBar-…-arm64.pkg` installer, launch LLMBar from Applications, then click **+** in the menu bar panel to add an account. Before upgrading, quit LLMBar and close the Honors Gallery.
+**[Download the LLMBar V1.0.0 installer (PKG)](https://github.com/windycn/LLMBar/releases/download/v1.0.0/LLMBar-V1.0.0-arm64.pkg)** for Apple silicon Macs running macOS 15 or later.
 
-Once the stable channel is live, LLMBar checks for new versions automatically. Choose Install when prompted to download, verify, and apply the update. Automatic checks can be adjusted under **Settings → Software Update**. The [Chinese user guide](docs/LLMBar-User-Guide-zh-CN.pdf) is also available offline from Settings.
+1. Double-click the PKG and follow the installer. Open LLMBar from Applications, click its menu bar icon, then click **+** to add an account.
+2. This release has not been notarized by Apple. If macOS cannot verify the developer, confirm you downloaded the installer from the link above. Open **System Settings → Privacy & Security**, find the blocked item and choose **Open Anyway**. [Apple’s installation guidance](https://support.apple.com/en-us/102445)
+3. Automatic update checks are enabled by default. You can also choose **Settings → Software Update**. Select **Install** when prompted to download and verify the update and relaunch. If an older copy shows manual installation, close the Honors Gallery, quit LLMBar, and install the new PKG once.
 
 ## Send alerts to your iPhone with Bark
 

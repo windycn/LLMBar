@@ -104,9 +104,11 @@
 
 ## 下载与安装
 
-需要 **Apple 芯片 Mac 和 macOS 15 或更新版本**。首个安装包公开后，会出现在 [GitHub Releases](https://github.com/windycn/LLMBar/releases) 的 **Assets** 中。选择 `LLMBar-…-arm64.pkg`，安装后从「应用程序」打开 LLMBar，再点击菜单栏里的「＋」添加账号。升级前请先退出应用并关闭荣誉展厅。
+**[下载 LLMBar V1.0.0 安装包（PKG）](https://github.com/windycn/LLMBar/releases/download/v1.0.0/LLMBar-V1.0.0-arm64.pkg)** · Apple 芯片 Mac，macOS 15 或更高版本。
 
-稳定频道启用后，LLMBar 会自动检查新版本。看到更新提示后点击安装，应用会下载、验证并完成更新。自动检查可在「设置 → 软件更新」调整。「设置」底部可以离线打开[中文使用手册](docs/LLMBar-User-Guide-zh-CN.pdf)。
+1. 首次安装时，双击下载的 PKG，按向导安装到「应用程序」。打开 LLMBar，点菜单栏图标，再点「＋」添加账号。
+2. 如果 macOS 提示无法验证开发者，本版尚未经过 Apple 公证。确认安装包来自上面的发行链接后，在「系统设置 → 隐私与安全性」找到刚被拦截的项目，点「仍要打开」并确认。[Apple 安装提示](https://support.apple.com/zh-cn/102445)
+3. 以后打开「设置 → 软件更新」即可检查更新，也可保留默认的自动检查。收到提示后选择安装，LLMBar 会下载并验证更新，然后重新启动。如果旧版显示「手动安装」，先关闭荣誉展厅、退出 LLMBar，再用新版 PKG 覆盖安装一次。
 
 ## 用 Bark 把提醒发到 iPhone
 
