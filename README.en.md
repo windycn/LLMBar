@@ -20,24 +20,37 @@ On the dashboard, hover over the colored bar in a **Codex or Antigravity seven-d
 
 ## Honors System
 
-<table>
-<tr>
-<td width="50%" valign="top"><strong>Honors Gallery</strong><br>Collect badges, equip titles, and choose what goes on the main stage.</td>
-<td width="50%" valign="top"><strong>Monthly and annual recaps</strong><br>Revisit active days, usage peaks, and favorite apps. Save the annual recap as a GIF or an MP4 with music.</td>
-</tr>
-<tr>
-<td valign="top"><img src="media/gallery.png" width="430" alt="Unlocked Honors Gallery with DeepSeek on the main stage"></td>
-<td valign="top"><img src="media/recap.gif" width="430" alt="Animated preview of monthly and annual recap chapters"></td>
-</tr>
-</table>
+<p align="center">
+  <a href="media/gallery.png"><img src="media/gallery-preview.png" width="48%" alt="Left: unlocked Honors Gallery featuring DeepSeek"></a>
+  <a href="media/recap.gif"><img src="media/recap.gif" width="48%" alt="Right: animated monthly and annual recap preview"></a>
+</p>
+
+Collect badges and equip titles in the **Honors Gallery**. **Monthly and annual recaps** trace active days, usage peaks, and favorite apps. Export the annual recap as a GIF or an MP4 with music.
 
 ### Share a badge
 
-The DeepSeek badge shows a whale on the front and an inscription on the back. When exporting, you can change the name and title or hide the date.
+Share both sides of the DeepSeek badge to show the whale and its engraved inscription. You can change the name and title, or hide the date.
 
-<img src="media/deepseek-share.png" width="500" alt="DeepSeek badge share card with the front and engraved reverse">
+<p align="center">
+  <a href="media/deepseek-share.png"><img src="media/deepseek-share.png" width="360" alt="DeepSeek badge share card with engraved reverse"></a>
+</p>
 
 *The screenshots and animation use demo data.*
+
+## How to read output speed
+
+The `tok/s` readout in the upper-left corner means output tokens per second. Hover for details, or click to open the chart.
+
+- **Live output** shows recent response speeds and can be filtered by app. Some sources show an estimate as the reply arrives or calculate one after the reply finishes, using the output and timing data available.
+- **Period averages** compare speeds over time. Only records with both output and elapsed time count toward the average. Token totals are available separately on the usage page.
+
+## Sleep and display controls
+
+These three shortcuts are at the bottom of the dashboard. Hover over any of them for a quick explanation.
+
+- **Keep awake with lid closed.** Keeps the MacBook running with the lid closed. Enabling it may require administrator authorization. Click again to restore the prior sleep setting.
+- **Keep display on.** Prevents the screen from turning off when idle. Click again to restore idle display sleep.
+- **Minimum brightness.** Fades the built-in display down while leaving the dashboard open. Click again to fade back up, use a keyboard brightness key, or use the built-in trackpad on supported MacBooks.
 
 ## Download and install
 
