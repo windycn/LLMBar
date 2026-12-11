@@ -1,13 +1,19 @@
-# LLMBar
+# LLMBar · Mac 菜单栏里的 AI 用量与额度
 
-在 Mac 菜单栏查看 Codex、Antigravity、WorkBuddy、豆包和豆包工作的额度、积分与用量。
+想知道 Codex 还能用多久、Antigravity 什么时候重置，或者今天 WorkBuddy、豆包用了多少积分？打开 Mac 菜单栏，就能查看各账号的剩余额度、重置时间和用量趋势。
 
-**[前往下载](https://github.com/windycn/LLMBar/releases)** · [版本记录](CHANGELOG.md) · [English](README.en.md)
+**[下载 LLMBar](https://github.com/windycn/LLMBar/releases)** · **[中文使用手册（PDF）](docs/LLMBar-User-Guide-zh-CN.pdf)** · [版本记录](CHANGELOG.md) · [English](README.en.md)
 
-<p>
-  <img src="media/dashboard.png" alt="LLMBar 主面板，显示 Codex 和 Antigravity 的账号额度" width="275">
-  <img src="media/gallery.png" alt="荣誉展厅的主收藏和精选徽章" width="505">
-</p>
+<img src="media/dashboard.png" alt="LLMBar macOS 菜单栏额度面板，展示 Codex 和 Antigravity 的剩余额度" width="340">
+
+## 支持的应用
+
+| 应用 | 可以查看 |
+| --- | --- |
+| OpenAI Codex | 额度窗口、重置时间、Credits、重置卡和本机 Token 用量 |
+| Google Antigravity（反重力） | Gemini、Claude / GPT 额度窗口及本机可用的模型用量 |
+| 腾讯 WorkBuddy | 积分余额、消耗明细、本机模型用量及账号同步入口 |
+| 豆包（Doubao）和豆包工作（Doubao Work） | 积分余额、消耗明细及账号提供的工作额度 |
 
 ## 下载与安装
 
@@ -29,7 +35,15 @@
 - **收藏与回顾**。在荣誉展厅查看徽章、称号和纪念册。年度总结可在本机导出 GIF 或带配乐的 MP4。
 - **控制屏幕**。主页底部可设置合盖防休、持续亮屏和最低亮度。点「最低亮度」后可在原位再次点击恢复。
 
-### 月度回顾与年度总结
+## 荣誉展厅
+
+把积累下来的使用记录变成徽章。可以把徽章戴到菜单栏，或保存带正面和背面铭文的分享图。下图是点亮后的示例展厅，以及 DeepSeek 徽章的双面分享图。
+
+<img src="media/gallery.png" alt="已点亮的荣誉展厅示例，以 DeepSeek 徽章为主展示" width="850">
+
+<img src="media/deepseek-share.png" alt="DeepSeek 徽章分享图，展示正面鲸鱼图案和背面铭文" width="460">
+
+## 月度回顾与年度总结
 
 <img src="media/recap.gif" alt="月度回顾与年度总结界面轮播" width="680">
 
