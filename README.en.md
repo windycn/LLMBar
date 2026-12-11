@@ -18,6 +18,10 @@ Supported apps include **OpenAI Codex, Google Antigravity, Tencent WorkBuddy, Do
 
 On the dashboard, hover over the colored bar in a **Codex or Antigravity seven-day quota** row. The tooltip uses your current cycle’s consumption rate to estimate when the quota might run out or whether it should last until reset. When enough recent history is available, it also gives a **14-day trend** estimate for comparison. WorkBuddy and Doubao credit bars show balance progress.
 
+<p align="center">
+  <a href="media/quota-forecast.png"><img src="media/quota-forecast.png" width="560" alt="Hovering over Codex’s seven-day quota shows current-cycle and 14-day forecasts"></a>
+</p>
+
 ## Honors System
 
 <p align="center">
@@ -44,6 +48,10 @@ The `tok/s` readout in the upper-left corner means output tokens per second. Hov
 - **Live output** shows recent response speeds and can be filtered by app. Some sources show an estimate as the reply arrives or calculate one after the reply finishes, using the output and timing data available.
 - **Period averages** compare speeds over time. Only records with both output and elapsed time count toward the average. Token totals are available separately on the usage page.
 
+<p align="center">
+  <a href="media/output-speed.png"><img src="media/output-speed.png" width="880" alt="Live output chart on the left and period-average speeds on the right"></a>
+</p>
+
 ## Sleep and display controls
 
 These three shortcuts are at the bottom of the dashboard. Hover over any of them for a quick explanation.
@@ -51,6 +59,10 @@ These three shortcuts are at the bottom of the dashboard. Hover over any of them
 - **Keep awake with lid closed.** Keeps the MacBook running with the lid closed. Enabling it may require administrator authorization. Click again to restore the prior sleep setting.
 - **Keep display on.** Prevents the screen from turning off when idle. Click again to restore idle display sleep.
 - **Minimum brightness.** Fades the built-in display down while leaving the dashboard open. Click again to fade back up, use a keyboard brightness key, or use the built-in trackpad on supported MacBooks.
+
+<p align="center">
+  <a href="media/power-controls.png"><img src="media/power-controls.png" width="560" alt="Dashboard shortcuts for lid sleep, keeping the display on, and minimum brightness"></a>
+</p>
 
 ## Download and install
 
