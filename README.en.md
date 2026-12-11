@@ -12,7 +12,7 @@ Before starting a long task, glance at your remaining Codex quota, Antigravity r
 
 - **Check quotas.** Pin the accounts you use most, hover for details, and check [weekly quota forecasts](#hover-over-a-seven-day-quota-bar) for Codex and Antigravity.
 - **Explore token usage.** Break it down by app, model, and date, or watch live output speed.
-- **Manage accounts and alerts.** Switch supported client accounts, configure macOS or Bark notifications, and mute them for six hours from the dashboard.
+- **Manage accounts and alerts.** Switch supported client accounts, configure macOS or [Bark notifications](#send-alerts-to-your-iphone-with-bark), and mute them for six hours from the dashboard.
 
 Supported apps include **OpenAI Codex, Google Antigravity, Tencent WorkBuddy, Doubao, and Doubao Work**. Available quotas and usage details vary by app.
 
@@ -100,6 +100,18 @@ These three shortcuts are at the bottom of the dashboard. Hover over any of them
 Requires **Apple silicon and macOS 15 or later**. The first installer will appear under **Assets** on [GitHub Releases](https://github.com/windycn/LLMBar/releases) once published. Open the `LLMBar-…-arm64.pkg` installer, launch LLMBar from Applications, then click **+** in the menu bar panel to add an account. Before upgrading, quit LLMBar and close the Honors Gallery.
 
 Once the stable channel is live, LLMBar checks for new versions automatically. Choose Install when prompted to download, verify, and apply the update. Automatic checks can be adjusted under **Settings → Software Update**. The [Chinese user guide](docs/LLMBar-User-Guide-zh-CN.pdf) is also available offline from Settings.
+
+## Send alerts to your iPhone with Bark
+
+LLMBar can send Bark alerts for low quotas, new Codex reset cards, and WorkBuddy check-in results. Choose which events you want to receive in Settings.
+
+1. [Install Bark from the App Store](https://apps.apple.com/us/app/bark-custom-notifications/id1403753865), open it on your iPhone, and allow notifications.
+2. In Bark, open the **Server** tab. Under the default server’s usage example, tap **Copy** and choose **Copy Key**.
+3. In LLMBar on your Mac, open **Settings → 手机推送 (Mobile Push)** and paste the device key. Send a test, confirm that it arrives, save the key, and enable mobile push.
+
+This version uses Bark’s hosted service at `https://api.day.app`. The Key help button shows illustrated steps. Keep your device key private. Bark also documents how to run its server independently.
+
+[App Store](https://apps.apple.com/us/app/bark-custom-notifications/id1403753865) · [Bark documentation](https://bark.day.app/) · [Bark client](https://github.com/Finb/Bark) · [Bark server setup](https://github.com/Finb/bark-server)
 
 ## Data and support
 

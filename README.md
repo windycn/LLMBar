@@ -12,7 +12,7 @@
 
 - **额度还够吗？** 看剩余比例、重置时间和积分。将常用账号固定到菜单栏，悬停可查看详情。Codex 和 Antigravity 的周额度支持[用量预测](#把鼠标停在7-天额度条上)。
 - **用量去哪儿了？** 按软件、模型和日期查看 Token 用量，沿图表追到具体时段，或点速度数字打开[输出速度页](#看懂输出速度)。
-- **换哪个账号继续？** 在同一个面板管理多个账号，切换受支持的客户端登录。可以启用 macOS 通知或 Bark 推送，也能从主页铃铛静音六小时。
+- **换哪个账号继续？** 在同一个面板管理多个账号，切换受支持的客户端登录。可以启用 macOS 通知或 [Bark 手机推送](#用-bark-把提醒发到-iphone)，也能从主页铃铛静音六小时。
 
 | 支持的应用 | 可查看的数据 |
 | --- | --- |
@@ -107,6 +107,18 @@
 需要 **Apple 芯片 Mac 和 macOS 15 或更新版本**。首个安装包公开后，会出现在 [GitHub Releases](https://github.com/windycn/LLMBar/releases) 的 **Assets** 中。选择 `LLMBar-…-arm64.pkg`，安装后从「应用程序」打开 LLMBar，再点击菜单栏里的「＋」添加账号。升级前请先退出应用并关闭荣誉展厅。
 
 稳定频道启用后，LLMBar 会自动检查新版本。看到更新提示后点击安装，应用会下载、验证并完成更新。自动检查可在「设置 → 软件更新」调整。「设置」底部可以离线打开[中文使用手册](docs/LLMBar-User-Guide-zh-CN.pdf)。
+
+## 用 Bark 把提醒发到 iPhone
+
+额度快用完、Codex 收到重置卡，或 WorkBuddy 签到完成时，LLMBar 可以通过 Bark 发通知到 iPhone。你可以在设置中选择要接收的事件。
+
+1. 在 iPhone 上从 [App Store 安装 Bark](https://apps.apple.com/cn/app/id1403753865)，打开应用并允许通知。
+2. 在 Bark 底部打开「服务器」，在默认服务器的「使用示例」下点「复制」，选择「复制 Key」。
+3. 在 Mac 打开 LLMBar 的「设置 → 手机推送」，粘贴设备 Key。点「发送测试」，确认手机收到后点「保存」，再开启「启用手机推送」。
+
+当前版本使用 Bark 官方服务 `https://api.day.app`。「如何获取 Key」里有图文指引。设备 Key 请保存在自己的设备上。Bark 也提供独立的自部署文档。
+
+[App Store](https://apps.apple.com/cn/app/id1403753865) · [Bark 官方文档](https://bark.day.app/) · [Bark 客户端](https://github.com/Finb/Bark) · [Bark 服务端部署](https://github.com/Finb/bark-server)
 
 ## 数据与反馈
 
