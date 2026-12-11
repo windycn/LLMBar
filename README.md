@@ -108,7 +108,13 @@ Codex 和 Antigravity 看剩余额度，WorkBuddy 和豆包看积分。手头有
 
 1. 首次安装时，双击下载的 PKG，按向导安装到「应用程序」。打开 LLMBar，点菜单栏图标，再点「＋」添加账号。
 2. 如果 macOS 提示无法验证开发者，本版尚未经过 Apple 公证。确认安装包来自上面的发行链接后，在「系统设置 → 隐私与安全性」找到刚被拦截的项目，点「仍要打开」并确认。[Apple 安装提示](https://support.apple.com/zh-cn/102445)
-3. LLMBar 默认自动检查更新。收到提醒后点「安装」，下载、验证和重启都由应用完成。想立即检查，可以打开「设置 → 软件更新」。如果旧版显示「手动安装」，先关闭荣誉展厅、退出 LLMBar，再用新版 PKG 覆盖安装一次。
+3. LLMBar 默认自动检查更新。主页图标旁出现红点时，点「有更新」查看详情。「安装更新」会下载并验证新版，「跳过这个版本」会收起红点，下个新版仍会提醒。在「设置 → 软件更新」里也可以手动检查，或开启「自动下载并安装」。
+
+**通过终端或 SSH 安装**　如果你正在远程操作目标 Mac，可以复制下面这一行，在已登录的 SSH 终端执行。命令会从本项目下载 V1.0.0，核对 SHA-256 后安装到「应用程序」。看到 `Password:` 时输入目标 Mac 的管理员密码，输入时屏幕不会显示字符。完成后可从「应用程序」打开 LLMBar。
+
+```sh
+(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v1.0.0/LLMBar-V1.0.0-arm64.pkg; echo "98895d474a02c6b95b972d23f6dd955ccdd5f9c9518f10bb2b70aee5241ec6d2  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
+```
 
 更多操作可在「设置」底部打开离线使用手册。
 

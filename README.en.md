@@ -99,7 +99,13 @@ These three shortcuts are at the bottom of the dashboard. Hover over any of them
 
 1. Double-click the PKG and follow the installer. Open LLMBar from Applications, click its menu bar icon, then click **+** to add an account.
 2. This release has not been notarized by Apple. If macOS cannot verify the developer, confirm you downloaded the installer from the link above. Open **System Settings → Privacy & Security**, find the blocked item and choose **Open Anyway**. [Apple’s installation guidance](https://support.apple.com/en-us/102445)
-3. Automatic update checks are enabled by default. You can also choose **Settings → Software Update**. Select **Install** when prompted to download and verify the update and relaunch. If an older copy shows manual installation, close the Honors Gallery, quit LLMBar, and install the new PKG once.
+3. LLMBar checks for updates automatically. When a red dot appears on the dashboard icon, click it to review the update. Choose **安装更新** to install or **跳过这个版本** to dismiss this version’s reminder. Under **Settings → Software Update**, you can also check now or enable automatic download and installation.
+
+**Install from Terminal or over SSH.** Run the following line on the target Mac. It downloads V1.0.0, checks its SHA-256 digest and installs it in Applications. At the password prompt, enter the target Mac administrator’s password.
+
+```sh
+(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v1.0.0/LLMBar-V1.0.0-arm64.pkg; echo "98895d474a02c6b95b972d23f6dd955ccdd5f9c9518f10bb2b70aee5241ec6d2  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
+```
 
 ## Send alerts to your iPhone with Bark
 
