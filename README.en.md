@@ -32,6 +32,16 @@ On the dashboard, hover over the colored bar in a **Codex or Antigravity seven-d
   <a href="media/quota-forecast.png"><img src="media/quota-forecast.png" width="560" alt="Hovering over Codex’s seven-day quota shows current-cycle and 14-day forecasts"></a>
 </p>
 
+Before starting a long task, hover over a Codex or Antigravity quota bar to see **estimated usage over the next five hours**. Each forecast uses the last one to three hours of activity for that account and quota window. It appears once enough data is available.
+
+## Schedule a Codex reset card
+
+Find a card under Codex and select **预约用卡**. Choose to use it five minutes before expiry, or use it sooner if your seven-day quota runs out. The second option keeps the same five-minute fallback.
+
+<p align="center"><img src="media/codex-reservation.png" width="386" alt="Codex reset card schedule and optional quit setting for ChatGPT (Codex)"></p>
+
+Confirm each card separately. You can cancel before execution, receive alerts on your Mac or through Bark, and optionally quit ChatGPT (Codex) after a successful reset. Keep your Mac awake and online with LLMBar running. Forecasts never trigger a reset. A successful reset cannot be undone.
+
 ## WorkBuddy account syncing and daily check-ins
 
 To pick up a conversation on another account, quit WorkBuddy, then click the sync icon next to the WorkBuddy heading. Choose the source and destination, then select conversations, memories, or both. The destination's existing conversations and memories are kept. You can also enable sync when switching accounts.
@@ -106,16 +116,16 @@ The three shortcuts are at the bottom of the dashboard. The two keep-awake optio
 
 ## Download and install
 
-**[Download the LLMBar V1.0.0 installer (PKG)](https://github.com/windycn/LLMBar/releases/download/v1.0.0/LLMBar-V1.0.0-arm64.pkg)** for Apple silicon Macs running macOS 15 or later.
+**[Download the LLMBar V1.1.0 installer (PKG)](https://github.com/windycn/LLMBar/releases/download/v1.1.0/LLMBar-V1.1.0-arm64.pkg)** for Apple silicon Macs running macOS 15 or later.
 
 1. Double-click the PKG and follow the installer. Open LLMBar from Applications, click its menu bar icon, then click **+** to add an account.
 2. This release has not been notarized by Apple. If macOS cannot verify the developer, confirm you downloaded the installer from the link above. Open **System Settings → Privacy & Security**, find the blocked item and choose **Open Anyway**. [Apple’s installation guidance](https://support.apple.com/en-us/102445)
 3. LLMBar checks for updates automatically. When a red dot appears on the dashboard icon, click it to review the update. Choose **安装更新** to install or **跳过这个版本** to dismiss this version’s reminder. Under **Settings → Software Update**, you can also check now or enable automatic download and installation.
 
-**Install from Terminal or over SSH.** Run the following line on the target Mac. It downloads V1.0.0, checks its SHA-256 digest and installs it in Applications. At the password prompt, enter the target Mac administrator’s password.
+**Install from Terminal or over SSH.** Run the following line on the target Mac. It downloads V1.1.0, checks its SHA-256 digest and installs it in Applications. At the password prompt, enter the target Mac administrator’s password.
 
 ```sh
-(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v1.0.0/LLMBar-V1.0.0-arm64.pkg; echo "24a3aa9faa36850063504820597b268872a2c96d9d95fdc24904d7048f642608  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
+(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v1.1.0/LLMBar-V1.1.0-arm64.pkg; echo "02874c82be7653f28299bac428dfba3c02479e0cb76dd3994c76a600c9ca15c1  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
 ```
 
 ## Send alerts to your iPhone with Bark

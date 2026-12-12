@@ -39,6 +39,21 @@ Codex 和 Antigravity 看剩余额度，WorkBuddy 和豆包看积分。手头有
   <a href="media/quota-forecast.png"><img src="media/quota-forecast.png" width="560" alt="在 Codex 的 7 天额度条上悬停，气泡并列显示本周期与近 14 天预测"></a>
 </p>
 
+准备跑一个长任务？悬停在 Codex 或 Antigravity 的额度条上，还能看到**未来 5 小时预计消耗**。LLMBar 按账号和额度窗口分别计算，参考最近 1 至 3 小时的实际消耗。记录不足时会先隐藏这项预测。
+
+## 预约使用 Codex 重置卡
+
+重置卡快到期，周额度却还够用？在 Codex 下找到那张卡，点「预约用卡」，可以选两种时机。
+
+- **到期前 5 分钟使用**，尽量把这张卡留到最后。
+- **7 天额度用尽时使用**，如果周额度先用完，就提前用卡。周额度还有剩余时，仍会在卡片到期前 5 分钟尝试使用。
+
+<p align="center"><img src="media/codex-reservation.png" width="386" alt="预约使用 Codex 重置卡，选择用卡时间和重置后是否退出 ChatGPT（Codex）"></p>
+
+每张卡都要单独确认。预约后可以在原处取消，也可以通过 Mac 或 Bark 接收提醒。想在重置成功后退出 ChatGPT（Codex），再勾选窗口里的退出选项。
+
+请保持 Mac 唤醒、联网并运行 LLMBar。预测不会触发用卡，重置成功后无法撤销。[查看使用帮助第 21 页](docs/LLMBar-User-Guide-zh-CN.pdf#page=21)
+
 ## WorkBuddy 对话同步和每日签到
 
 换到另一个 WorkBuddy 账号，还想接着聊上次的话题？先退出 WorkBuddy，再点 LLMBar 里 WorkBuddy 名字旁的同步按钮。选好从哪个账号复制到哪个账号，对话和记忆可以分开选，目标账号原来的内容会保留。也可以为目标账号开启「切换时同步对话和记忆」。
@@ -115,16 +130,16 @@ Codex 和 Antigravity 看剩余额度，WorkBuddy 和豆包看积分。手头有
 
 ## 下载与安装
 
-**[下载 LLMBar V1.0.0 安装包（PKG）](https://github.com/windycn/LLMBar/releases/download/v1.0.0/LLMBar-V1.0.0-arm64.pkg)** · Apple 芯片 Mac，macOS 15 或更高版本。
+**[下载 LLMBar V1.1.0 安装包（PKG）](https://github.com/windycn/LLMBar/releases/download/v1.1.0/LLMBar-V1.1.0-arm64.pkg)** · Apple 芯片 Mac，macOS 15 或更高版本。
 
 1. 首次安装时，双击下载的 PKG，按向导安装到「应用程序」。打开 LLMBar，点菜单栏图标，再点「＋」添加账号。
 2. 如果 macOS 提示无法验证开发者，本版尚未经过 Apple 公证。确认安装包来自上面的发行链接后，在「系统设置 → 隐私与安全性」找到刚被拦截的项目，点「仍要打开」并确认。[Apple 安装提示](https://support.apple.com/zh-cn/102445)
 3. LLMBar 默认自动检查更新。主页图标旁出现红点时，点「有更新」查看详情。「安装更新」会下载并验证新版，「跳过这个版本」会收起红点，下个新版仍会提醒。在「设置 → 软件更新」里也可以手动检查，或开启「自动下载并安装」。
 
-**通过终端或 SSH 安装**　如果你正在远程操作目标 Mac，可以复制下面这一行，在已登录的 SSH 终端执行。命令会从本项目下载 V1.0.0，核对 SHA-256 后安装到「应用程序」。看到 `Password:` 时输入目标 Mac 的管理员密码，输入时屏幕不会显示字符。完成后可从「应用程序」打开 LLMBar。
+**通过终端或 SSH 安装**　如果你正在远程操作目标 Mac，可以复制下面这一行，在已登录的 SSH 终端执行。命令会从本项目下载 V1.1.0，核对 SHA-256 后安装到「应用程序」。看到 `Password:` 时输入目标 Mac 的管理员密码，输入时屏幕不会显示字符。完成后可从「应用程序」打开 LLMBar。
 
 ```sh
-(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v1.0.0/LLMBar-V1.0.0-arm64.pkg; echo "24a3aa9faa36850063504820597b268872a2c96d9d95fdc24904d7048f642608  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
+(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v1.1.0/LLMBar-V1.1.0-arm64.pkg; echo "02874c82be7653f28299bac428dfba3c02479e0cb76dd3994c76a600c9ca15c1  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
 ```
 
 更多操作可在「设置」底部打开离线使用手册。
