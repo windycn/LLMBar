@@ -79,6 +79,17 @@ Codex 和 Antigravity 看剩余额度，WorkBuddy 和豆包看积分。手头有
 
 *界面截图和动图均使用示例数据。*
 
+## 今天的 Token 都用在哪个模型上？
+
+点主页的 **Token 总量**，在「总览」里选今天、近 7 天、近 30 天或总计。想知道 ChatGPT 一共用了多少，选「按系列」。再点 ChatGPT，就能看到它自己的趋势图、用量合计和各型号占比。
+
+同一个 GPT-6.3 Astra，可能在 Codex 和 WorkBuddy 里都用过。「按型号」会先把用量加在一起。展开这一行，就能核对各软件分别用了多少，连日志里的原始型号也能看到。豆包的估算输出在豆包页单列，未定价的模型仍然计入用量。
+
+<p align="center">
+  <a href="media/model-families.png"><img src="media/model-families.png" width="40%" alt="按系列查看今天的用量和占比"></a>
+  <a href="media/model-series.png"><img src="media/model-series.png" width="40%" alt="选择 ChatGPT 后查看系列合计与各型号占比"></a>
+</p>
+
 ## 看懂输出速度
 
 主页左上角的 `tok/s` 是每秒输出的 Token 数。把鼠标停在数字上可看速度详情，点击可打开图表。
@@ -92,7 +103,7 @@ Codex 和 Antigravity 看剩余额度，WorkBuddy 和豆包看积分。手头有
 
 ## 合盖防休、持续亮屏与最低亮度
 
-三个按钮都在主页底部，悬停可查看简短提示。
+三个按钮都在主页底部。合盖防休和持续亮屏默认关闭，退出 LLMBar 后会恢复原设置。
 
 - **合盖防休**。合上 MacBook 后保持运行。首次启用可能需要管理员授权，再点恢复原系统睡眠设置。
 - **持续亮屏**。防止屏幕因闲置自动熄灭，再点恢复自动熄屏。
@@ -113,7 +124,7 @@ Codex 和 Antigravity 看剩余额度，WorkBuddy 和豆包看积分。手头有
 **通过终端或 SSH 安装**　如果你正在远程操作目标 Mac，可以复制下面这一行，在已登录的 SSH 终端执行。命令会从本项目下载 V1.0.0，核对 SHA-256 后安装到「应用程序」。看到 `Password:` 时输入目标 Mac 的管理员密码，输入时屏幕不会显示字符。完成后可从「应用程序」打开 LLMBar。
 
 ```sh
-(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v1.0.0/LLMBar-V1.0.0-arm64.pkg; echo "4443f64142e612760eaa3e9aad4b74b2dae4ed54ea5f01bc3d125a8f1339a79d  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
+(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v1.0.0/LLMBar-V1.0.0-arm64.pkg; echo "824c4051140cb235895c751a92c04d49cc91f5b9a591d4a826f8e3f4186f7646  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
 ```
 
 更多操作可在「设置」底部打开离线使用手册。
@@ -124,7 +135,7 @@ Codex 和 Antigravity 看剩余额度，WorkBuddy 和豆包看积分。手头有
 
 1. 在 iPhone 上从 [App Store 安装 Bark](https://apps.apple.com/cn/app/id1403753865)，打开应用并允许通知。
 2. 在 Bark 底部打开「服务器」，在默认服务器的「使用示例」下点「复制」，选择「复制 Key」。
-3. 在 Mac 打开 LLMBar 的「设置 → 手机推送」，粘贴设备 Key。点「发送测试」，确认手机收到后点「保存」，再开启「启用手机推送」。
+3. 在 Mac 打开 LLMBar 的「设置 → 手机推送」，粘贴设备 Key。点「保存并启用」，再点「发送测试」确认手机收到提醒。
 
 当前版本使用 Bark 官方服务 `https://api.day.app`。「如何获取 Key」里有图文指引。设备 Key 请保存在自己的设备上。Bark 也提供独立的自部署文档。
 

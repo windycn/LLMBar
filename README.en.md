@@ -70,6 +70,17 @@ Share both sides of the DeepSeek badge to show the whale and its engraved inscri
 
 *The screenshots and animation use demo data.*
 
+## Which models used your tokens today?
+
+Click the **token total** on the dashboard. In Overview, pick today, the last 7 or 30 days, or all time. Group by family to see how much you used ChatGPT, then select it for its trend, total and breakdown by model.
+
+If you used GPT-6.3 Astra in both Codex and WorkBuddy, the model view combines their usage. Expand the row to see each app’s contribution and the original model IDs. Models without a known price still count toward usage. Doubao’s estimated output appears separately on its own page.
+
+<p align="center">
+  <a href="media/model-families.png"><img src="media/model-families.png" width="40%" alt="Today’s usage by model family"></a>
+  <a href="media/model-series.png"><img src="media/model-series.png" width="40%" alt="ChatGPT total and share by model"></a>
+</p>
+
 ## How to read output speed
 
 The `tok/s` readout in the upper-left corner means output tokens per second. Hover for details, or click to open the chart.
@@ -83,7 +94,7 @@ The `tok/s` readout in the upper-left corner means output tokens per second. Hov
 
 ## Sleep and display controls
 
-These three shortcuts are at the bottom of the dashboard. Hover over any of them for a quick explanation.
+The three shortcuts are at the bottom of the dashboard. The two keep-awake options default to off and reset when you quit LLMBar.
 
 - **Keep awake with lid closed.** Keeps the MacBook running with the lid closed. Enabling it may require administrator authorization. Click again to restore the prior sleep setting.
 - **Keep display on.** Prevents the screen from turning off when idle. Click again to restore idle display sleep.
@@ -104,7 +115,7 @@ These three shortcuts are at the bottom of the dashboard. Hover over any of them
 **Install from Terminal or over SSH.** Run the following line on the target Mac. It downloads V1.0.0, checks its SHA-256 digest and installs it in Applications. At the password prompt, enter the target Mac administrator’s password.
 
 ```sh
-(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v1.0.0/LLMBar-V1.0.0-arm64.pkg; echo "4443f64142e612760eaa3e9aad4b74b2dae4ed54ea5f01bc3d125a8f1339a79d  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
+(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v1.0.0/LLMBar-V1.0.0-arm64.pkg; echo "824c4051140cb235895c751a92c04d49cc91f5b9a591d4a826f8e3f4186f7646  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
 ```
 
 ## Send alerts to your iPhone with Bark
@@ -113,7 +124,7 @@ LLMBar can send Bark alerts for low quotas, new Codex reset cards, and WorkBuddy
 
 1. [Install Bark from the App Store](https://apps.apple.com/us/app/bark-custom-notifications/id1403753865), open it on your iPhone, and allow notifications.
 2. In Bark, open the **Server** tab. Under the default server’s usage example, tap **Copy** and choose **Copy Key**.
-3. In LLMBar on your Mac, open **Settings → 手机推送 (Mobile Push)** and paste the device key. Send a test, confirm that it arrives, save the key, and enable mobile push.
+3. In LLMBar on your Mac, open **Settings → 手机推送 (Mobile Push)** and paste the device key. Click **保存并启用 (Save and Enable)**, then send a test and check your phone.
 
 This version uses Bark’s hosted service at `https://api.day.app`. The Key help button shows illustrated steps. Keep your device key private. Bark also documents how to run its server independently.
 
