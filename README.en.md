@@ -133,7 +133,7 @@ The three shortcuts are at the bottom of the dashboard. The two keep-awake optio
 **Install from Terminal or over SSH.** Run the following line on the target Mac. It downloads V2.0.0, checks its SHA-256 digest and installs it in Applications. At the password prompt, enter the target Mac administrator’s password.
 
 ```sh
-(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg; echo "1f996108783cb7d68b13195acfb982ba09b6aa00a6b4a23042868664b51dc11a  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
+(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg; echo "d526db1e805d9e6a5c41bc72d5fcc4cb329483dac684acf10b498cee7113c56e  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
 ```
 
 ## Send alerts to your iPhone with Bark
