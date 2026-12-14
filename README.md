@@ -10,6 +10,15 @@
 
 <img src="media/dashboard.png" alt="LLMBar 的浅色与深色液态玻璃面板，展示同一背景下的额度和重置时间" width="880">
 
+## V2.0.0 有哪些新变化？
+
+- **昨晚用了多少额度？** 悬停额度条，选近 12 小时，沿曲线对照睡前和起床时的读数。最细可按 5 分钟查看，跨周期时分段显示。
+- **重置卡快到期了吗？** 收起卡包也能看到 24 小时内即将到期的张数。展开后逐张预约，多张周额度预约优先处理较早到期的卡。
+- **任务在等我吗？** 在通知偏好里选择「离开电脑」。Mac 和 Bark 可分别设置，最多绑定 3 个 Bark 设备。点击顶部铃铛查发送记录、展开详情或恢复提醒。
+- **今天主要用了什么模型？** 点击报纸图标查看简报。可在晚上看当天进度，第二天早上再看全天数据。历史简报支持日、周、月、年四种范围。
+
+[完整更新说明](https://github.com/windycn/LLMBar/releases/tag/v2.0.0) · [图文手册](docs/LLMBar-User-Guide-zh-CN.pdf)
+
 ## 菜单栏里能看到什么
 
 Codex 和 Antigravity 看剩余额度，WorkBuddy 和豆包看积分。手头有几个账号，可以只把最常用的固定在菜单栏，其余的留在面板里。点左上角的速度数字能看到最近的回复有多快，点 Token 总量则能按日期、软件和模型往下看。
@@ -130,23 +139,23 @@ Codex 和 Antigravity 看剩余额度，WorkBuddy 和豆包看积分。手头有
 
 ## 下载与安装
 
-**[下载 LLMBar V1.1.0 安装包（PKG）](https://github.com/windycn/LLMBar/releases/download/v1.1.0/LLMBar-V1.1.0-arm64.pkg)** · Apple 芯片 Mac，macOS 15 或更高版本。
+**[下载 LLMBar V2.0.0 安装包（PKG）](https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg)** · Apple 芯片 Mac，macOS 15 或更高版本。
 
 1. 首次安装时，双击下载的 PKG，按向导安装到「应用程序」。打开 LLMBar，点菜单栏图标，再点「＋」添加账号。
 2. 如果 macOS 提示无法验证开发者，本版尚未经过 Apple 公证。确认安装包来自上面的发行链接后，在「系统设置 → 隐私与安全性」找到刚被拦截的项目，点「仍要打开」并确认。[Apple 安装提示](https://support.apple.com/zh-cn/102445)
 3. LLMBar 默认自动检查更新。主页图标旁出现红点时，点「有更新」查看详情。「安装更新」会下载并验证新版，「跳过这个版本」会收起红点，下个新版仍会提醒。在「设置 → 软件更新」里也可以手动检查，或开启「自动下载并安装」。
 
-**通过终端或 SSH 安装**　如果你正在远程操作目标 Mac，可以复制下面这一行，在已登录的 SSH 终端执行。命令会从本项目下载 V1.1.0，核对 SHA-256 后安装到「应用程序」。看到 `Password:` 时输入目标 Mac 的管理员密码，输入时屏幕不会显示字符。完成后可从「应用程序」打开 LLMBar。
+**通过终端或 SSH 安装**　如果你正在远程操作目标 Mac，可以复制下面这一行，在已登录的 SSH 终端执行。命令会从本项目下载 V2.0.0，核对 SHA-256 后安装到「应用程序」。看到 `Password:` 时输入目标 Mac 的管理员密码，输入时屏幕不会显示字符。完成后可从「应用程序」打开 LLMBar。
 
 ```sh
-(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v1.1.0/LLMBar-V1.1.0-arm64.pkg; echo "02874c82be7653f28299bac428dfba3c02479e0cb76dd3994c76a600c9ca15c1  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
+(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg; echo "1f996108783cb7d68b13195acfb982ba09b6aa00a6b4a23042868664b51dc11a  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
 ```
 
 更多操作可在「设置」底部打开离线使用手册。
 
 ## 用 Bark 把提醒发到 iPhone
 
-额度快用完、Codex 收到重置卡，或 WorkBuddy 签到完成时，LLMBar 可以通过 Bark 发通知到 iPhone。哪些事值得提醒，由你在设置里勾选。想安静一会儿，点主页面板底部的铃铛就能静音六小时。
+额度快用完、Codex 收到重置卡，或 WorkBuddy 签到完成时，LLMBar 可以通过 Bark 发通知到 iPhone。哪些事值得提醒，由你在设置里勾选。想安静一会儿，点主页面板底部的铃铛就能静音。默认 6 小时，可在通知页改为 1 至 24 小时。
 
 1. 在 iPhone 上从 [App Store 安装 Bark](https://apps.apple.com/cn/app/id1403753865)，打开应用并允许通知。
 2. 在 Bark 底部打开「服务器」，在默认服务器的「使用示例」下点「复制」，选择「复制 Key」。
