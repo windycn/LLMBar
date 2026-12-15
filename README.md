@@ -14,7 +14,7 @@
 
 - **上周期用了多少？** 在 Codex 或 Antigravity 的额度曲线上，移近或点一下橙色重置点。上周期的用量、余额和消耗速度会出现在「上周期小结」里。匹配到本机记录时还可查看输入与输出 Token 及 API 费用估算。Mac 和 Bark 的额度重置提醒也会附上小结。
 - **为什么余额往上跳了？** LLMBar 会核对重置时间和用卡记录。Antigravity 在同一窗口内小幅回升时，曲线标出「读数微调」，随后回落的部分不会重复计算。
-- **哪条提醒需要马上处理？** 通知图标上会标出任务状态。Codex 使用透明云朵图标，右上角的标记避开终端符号。问号表示等你回答，盾牌表示等待授权，对勾表示本轮完成。蓝色回转箭头表示额度重置。Bark 优先使用自定义图标。任务结束时，若记录完整，通知会显示耗时、Token 总量和输入输出明细。
+- **哪条提醒需要马上处理？** 通知图标上会标出任务状态。Codex 在 Mac 上使用透明云朵，在 Bark 上默认使用经典白底图标。问号表示等你回答，盾牌表示等待授权，对勾表示本轮完成。蓝色回转箭头表示额度重置。Bark 优先使用自定义图标。Bark 默认显示完整账号，可能出现在锁屏上，可在手机推送设置中选择「隐私账号」或「不显示」。任务结束时，若记录完整，通知会显示耗时、Token 总量和输入输出明细。
 
 ## V2.0 常用功能
 
@@ -156,7 +156,7 @@ Codex 和 Antigravity 看剩余额度，WorkBuddy 和豆包看积分。手头有
 **通过终端或 SSH 安装**　如果你正在远程操作目标 Mac，可以复制下面这一行，在已登录的 SSH 终端执行。命令会从本项目下载 V2.0.4，核对 SHA-256 后安装到「应用程序」。看到 `Password:` 时输入目标 Mac 的管理员密码，输入时屏幕不会显示字符。完成后可从「应用程序」打开 LLMBar。
 
 ```sh
-(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg; echo "7fd25039b0692c99b44652517ed284c92900693eafd8fe4a62312cea7ef70dc6  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
+(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg; echo "08bdefdda3cfc9e2ca649acfdac65f60dfe77f4764612f0b7c46c76956fe2b6a  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
 ```
 
 更多操作可在「设置」底部打开离线使用手册。

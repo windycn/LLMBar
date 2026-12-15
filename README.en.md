@@ -16,7 +16,7 @@ Hover over a Codex or Antigravity quota bar, then move the pointer to an orange 
 
 The chart and alerts now use the same reset rules. Small Antigravity corrections within a window no longer count twice. Fractional readings near zero or full quota stay distinct from those endpoints.
 
-The Codex cloud has a transparent background. Its status symbol sits above the prompt, clear of the Bark logo. Look for a question mark when a task needs an answer, a shield for an approval request, a checkmark for completion and a blue arrow for a quota reset. Custom Bark icons still take precedence. When timing and usage data are available, the completion alert shows the duration, total tokens, and an input/output breakdown.
+Codex uses a transparent cloud on Mac and the classic white background in Bark. Look for a question mark when a task needs an answer, a shield for an approval request, a checkmark for completion and a blue arrow for a quota reset. Custom Bark icons still take precedence. Full account names may appear on your lock screen by default. You can mask or hide them in mobile push settings. When timing and usage data are available, the completion alert shows the duration, total tokens, and an input/output breakdown.
 
 ## V2.0 highlights
 
@@ -143,7 +143,7 @@ The three shortcuts are at the bottom of the dashboard. The two keep-awake optio
 **Install from Terminal or over SSH.** Run the following line on the target Mac. It downloads V2.0.4, checks its SHA-256 digest and installs it in Applications. At the password prompt, enter the target Mac administrator’s password.
 
 ```sh
-(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg; echo "7fd25039b0692c99b44652517ed284c92900693eafd8fe4a62312cea7ef70dc6  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
+(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg; echo "08bdefdda3cfc9e2ca649acfdac65f60dfe77f4764612f0b7c46c76956fe2b6a  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
 ```
 
 ## Send alerts to your iPhone with Bark
