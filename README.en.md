@@ -16,7 +16,7 @@ Hover over a Codex or Antigravity quota bar, then move the pointer to an orange 
 
 The chart and alerts now use the same reset rules. Small Antigravity corrections within a window no longer count twice. Fractional readings near zero or full quota stay distinct from those endpoints.
 
-Look for a question mark when a task needs an answer, a shield for an approval request, a checkmark for completion and a blue arrow for a quota reset. Custom Bark icons still take precedence.
+Status symbols sit directly on each app icon, clear of the Bark logo. Look for a question mark when a task needs an answer, a shield for an approval request, a checkmark for completion and a blue arrow for a quota reset. Custom Bark icons still take precedence.
 
 ## V2.0 highlights
 
@@ -143,7 +143,7 @@ The three shortcuts are at the bottom of the dashboard. The two keep-awake optio
 **Install from Terminal or over SSH.** Run the following line on the target Mac. It downloads V2.0.4, checks its SHA-256 digest and installs it in Applications. At the password prompt, enter the target Mac administrator’s password.
 
 ```sh
-(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg; echo "06031e315478236647ba63c6127bfb6ee099943449e0cf15a6d31b46a7a223f3  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
+(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg; echo "c8674471963d788b083aa389349e63cd10a3ccf3b41595ca26408d6aec89d384  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
 ```
 
 ## Send alerts to your iPhone with Bark
