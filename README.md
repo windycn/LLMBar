@@ -10,7 +10,13 @@
 
 <img src="media/dashboard.png" alt="LLMBar 的浅色与深色液态玻璃面板，展示同一背景下的额度和重置时间" width="880">
 
-## V2.0.3 有哪些新变化？
+## V2.0.4 有哪些新变化？
+
+- **上周期用了多少？** 在 Codex 或 Antigravity 的额度曲线上，移近或点一下橙色重置点。上周期的用量、余额和消耗速度会出现在「上周期小结」里。匹配到本机记录时还可查看输入与输出 Token 及 API 费用估算。Mac 和 Bark 的额度重置提醒也会附上小结。
+- **为什么余额往上跳了？** LLMBar 会核对重置时间和用卡记录。Antigravity 在同一窗口内小幅回升时，曲线标出「读数微调」，随后回落的部分不会重复计算。
+- **哪条提醒需要马上处理？** 任务图标中的问号表示等你回答，盾牌表示等待授权，对勾表示任务完成。蓝色回转箭头表示额度重置。Bark 保留自定义图标优先。
+
+## V2.0 常用功能
 
 - **昨晚用了多少额度？** 悬停额度条，选近 12 小时，沿曲线对照睡前和起床时的读数。最细可按 5 分钟查看，跨周期时分段显示。
 - **重置卡快到期了吗？** 收起卡包也能看到 24 小时内即将到期的张数。展开后逐张预约，多张周额度预约优先处理较早到期的卡。
@@ -141,16 +147,16 @@ Codex 和 Antigravity 看剩余额度，WorkBuddy 和豆包看积分。手头有
 
 ## 下载与安装
 
-**[下载 LLMBar V2.0.3 安装包（PKG）](https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg)** · Apple 芯片 Mac，macOS 15 或更高版本。
+**[下载 LLMBar V2.0.4 安装包（PKG）](https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg)** · Apple 芯片 Mac，macOS 15 或更高版本。
 
 1. 首次安装时，双击下载的 PKG，按向导安装到「应用程序」。打开 LLMBar，点菜单栏图标，再点「＋」添加账号。
 2. 如果 macOS 提示无法验证开发者，本版尚未经过 Apple 公证。确认安装包来自上面的发行链接后，在「系统设置 → 隐私与安全性」找到刚被拦截的项目，点「仍要打开」并确认。[Apple 安装提示](https://support.apple.com/zh-cn/102445)
 3. LLMBar 默认自动检查更新。主页图标旁出现红点时，点「有更新」查看详情。「安装更新」会下载并验证新版，「跳过这个版本」会收起红点，下个新版仍会提醒。在「设置 → 软件更新」里也可以手动检查，或开启「自动下载并安装」。
 
-**通过终端或 SSH 安装**　如果你正在远程操作目标 Mac，可以复制下面这一行，在已登录的 SSH 终端执行。命令会从本项目下载 V2.0.3，核对 SHA-256 后安装到「应用程序」。看到 `Password:` 时输入目标 Mac 的管理员密码，输入时屏幕不会显示字符。完成后可从「应用程序」打开 LLMBar。
+**通过终端或 SSH 安装**　如果你正在远程操作目标 Mac，可以复制下面这一行，在已登录的 SSH 终端执行。命令会从本项目下载 V2.0.4，核对 SHA-256 后安装到「应用程序」。看到 `Password:` 时输入目标 Mac 的管理员密码，输入时屏幕不会显示字符。完成后可从「应用程序」打开 LLMBar。
 
 ```sh
-(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg; echo "f3467140f7ef6817f45f8801a73ee771e7e9a25a937cd70186f10507cb7f7cf7  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
+(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg; echo "06031e315478236647ba63c6127bfb6ee099943449e0cf15a6d31b46a7a223f3  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
 ```
 
 更多操作可在「设置」底部打开离线使用手册。
