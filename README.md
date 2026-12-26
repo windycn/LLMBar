@@ -10,7 +10,14 @@
 
 <img src="media/dashboard.png" alt="LLMBar 的浅色与深色液态玻璃面板，展示同一背景下的额度和重置时间" width="880">
 
-## V2.0.4 有哪些新变化？
+## V2.1.0 有哪些新变化？
+
+- **从提醒回到对话**　在 Mac 点按新的 Codex 任务提醒，或在通知详情里点「打开对应对话」。无法确认目标时会打开通知记录。
+- **只收关心的提醒**　按应用选择 Mac、Bark 通知。普通完成提醒可以合并，待回答与失败单独提醒。异常中心可看历史和恢复状态。
+- **比较今天与昨天**　主页和用量页新增「昨天」。主页输入、输出统一显示整数，详细用量保留原始计数。日报新增夜间用量。
+- **分别切换两款豆包**　选择客户端，只切换该客户端的本机账号。WorkBuddy 手动同步默认仅对话。
+
+## 额度重置与通知图标
 
 - **上周期用了多少？** 在 Codex 或 Antigravity 的额度曲线上，移近或点一下橙色重置点。上周期的用量、余额和消耗速度会出现在「上周期小结」里。匹配到本机记录时还可查看输入与输出 Token 及 API 费用估算。Mac 和 Bark 的额度重置提醒也会附上小结。
 - **为什么余额往上跳了？** LLMBar 会核对重置时间和用卡记录。Antigravity 在同一窗口内小幅回升时，曲线标出「读数微调」，随后回落的部分不会重复计算。
@@ -21,11 +28,11 @@
 - **昨晚用了多少额度？** 悬停额度条，选近 12 小时，沿曲线对照睡前和起床时的读数。最细可按 5 分钟查看，跨周期时分段显示。
 - **重置卡快到期了吗？** 收起卡包也能看到 24 小时内即将到期的张数。展开后逐张预约，多张周额度预约优先处理较早到期的卡。
 - **离开电脑时提醒**　出门前点顶部铃铛，在「离开电脑时提醒」旁选 Mac 或 Bark。点标题可一次开启已启用的渠道，再点一次恢复原来的提醒。这个模式需要手动开启，请保持 Mac 唤醒、联网，并让 LLMBar 继续运行。
-- **哪些事值得回来处理？**　除了等待确认、执行失败、额度受限和异常消耗，还会提醒任务完成或 15 分钟没有进展。Codex 有问题等你回答时也会提醒。能匹配到任务时显示「任务标题」，记录完整时附耗时和 Token 用量。
+- **哪些事值得回来处理？**　除了等待确认、执行失败、额度受限和异常消耗，还会提醒任务完成或超过设定时间仍无进展（默认 15 分钟）。Codex 有问题等你回答时也会提醒。能匹配到任务时显示「任务标题」，记录完整时附耗时和 Token 用量。
 - **动态图标**　默认在菜单栏显示任务状态。生成时图标轻微流动，橙色表示等待确认，绿色表示完成，红色表示失败，黄色表示长时间无进展，靛色表示额度受限。空闲时恢复静态。到「设置 → 菜单栏显示 → 显示任务状态」可关闭或改用独立图标。Codex、Antigravity 和 WorkBuddy 可显示的状态取决于各自的任务记录。
 - **今天主要用了什么模型？** 点击报纸图标查看简报。可在晚上看当天进度，第二天早上再看全天数据。历史简报支持日、周、月、年四种范围。
 
-[完整更新说明](https://github.com/windycn/LLMBar/releases/tag/v2.0.0) · [图文手册](docs/LLMBar-User-Guide-zh-CN.pdf)
+[完整更新说明](https://github.com/windycn/LLMBar/releases/tag/v2.1.0) · [图文手册](docs/LLMBar-User-Guide-zh-CN.pdf)
 
 ## 菜单栏里能看到什么
 
@@ -147,16 +154,16 @@ Codex 和 Antigravity 看剩余额度，WorkBuddy 和豆包看积分。手头有
 
 ## 下载与安装
 
-**[下载 LLMBar V2.0.4 安装包（PKG）](https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg)** · Apple 芯片 Mac，macOS 15 或更高版本。
+**[下载 LLMBar V2.1.0 安装包（PKG）](https://github.com/windycn/LLMBar/releases/download/v2.1.0/LLMBar-V2.1.0-arm64.pkg)** · Apple 芯片 Mac，macOS 15 或更高版本。
 
 1. 首次安装时，双击下载的 PKG，按向导安装到「应用程序」。打开 LLMBar，点菜单栏图标，再点「＋」添加账号。
 2. 如果 macOS 提示无法验证开发者，本版尚未经过 Apple 公证。确认安装包来自上面的发行链接后，在「系统设置 → 隐私与安全性」找到刚被拦截的项目，点「仍要打开」并确认。[Apple 安装提示](https://support.apple.com/zh-cn/102445)
 3. LLMBar 默认自动检查更新。主页图标旁出现红点时，点「有更新」查看详情。「安装更新」会下载并验证新版，「跳过这个版本」会收起红点，下个新版仍会提醒。在「设置 → 软件更新」里也可以手动检查，或开启「自动下载并安装」。
 
-**通过终端或 SSH 安装**　如果你正在远程操作目标 Mac，可以复制下面这一行，在已登录的 SSH 终端执行。命令会从本项目下载 V2.0.4，核对 SHA-256 后安装到「应用程序」。看到 `Password:` 时输入目标 Mac 的管理员密码，输入时屏幕不会显示字符。完成后可从「应用程序」打开 LLMBar。
+**通过终端或 SSH 安装**　如果你正在远程操作目标 Mac，可以复制下面这一行，在已登录的 SSH 终端执行。命令会从本项目下载 V2.1.0，核对 SHA-256 后安装到「应用程序」。看到 `Password:` 时输入目标 Mac 的管理员密码，输入时屏幕不会显示字符。完成后可从「应用程序」打开 LLMBar。
 
 ```sh
-(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.0.0/LLMBar-V2.0.0-arm64.pkg; echo "55854fb8fbca70f19b97fffd0c4e6db14859bddd0f87ffb315bcfed2fc5223e9  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
+(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.1.0/LLMBar-V2.1.0-arm64.pkg; echo "94439fd4f94149c0ffc7588e3536c9b839a74e8ee6d5eb9b9e697fef7a2faae7  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
 ```
 
 更多操作可在「设置」底部打开离线使用手册。
