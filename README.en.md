@@ -10,7 +10,9 @@ The little badge beside the app name keeps a different kind of record. Open the 
 
 <img src="media/dashboard.png" alt="Light and dark Liquid Glass dashboards showing quotas and reset times" width="880">
 
-## New in V2.1.0
+## New in V2.1.1
+
+- **Codex weekly quota.** A stale reading from the previous cycle no longer triggers another reset alert or an extra drop in the chart.
 
 - Click a new Codex task notification on Mac to open its conversation. If the conversation cannot be identified, LLMBar opens notification history.
 - Choose apps for Mac and Bark alerts, group routine completions and track recurring issues and recoveries. Questions and failures stay separate.
@@ -33,7 +35,7 @@ Hover over a quota bar to review overnight usage in five-minute intervals. The c
 
 Choose task alerts separately for Mac and Bark, with up to three Bark devices. Open the bell to review delivery history. Use the newspaper icon for daily and weekly summaries, or look back by day, week, month or year.
 
-[Release notes](https://github.com/windycn/LLMBar/releases/tag/v2.1.0) · [Illustrated guide in Chinese](docs/LLMBar-User-Guide-zh-CN.pdf)
+[Release notes](https://github.com/windycn/LLMBar/releases/tag/v2.1.1) · [Illustrated guide in Chinese](docs/LLMBar-User-Guide-zh-CN.pdf)
 
 ## What’s in the menu bar?
 
@@ -141,16 +143,16 @@ The three shortcuts are at the bottom of the dashboard. The two keep-awake optio
 
 ## Download and install
 
-**[Download the LLMBar V2.1.0 installer (PKG)](https://github.com/windycn/LLMBar/releases/download/v2.1.0/LLMBar-V2.1.0-arm64.pkg)** for Apple silicon Macs running macOS 15 or later.
+**[Download the LLMBar V2.1.1 installer (PKG)](https://github.com/windycn/LLMBar/releases/download/v2.1.1/LLMBar-V2.1.1-arm64.pkg)** for Apple silicon Macs running macOS 15 or later.
 
 1. Double-click the PKG and follow the installer. Open LLMBar from Applications, click its menu bar icon, then click **+** to add an account.
 2. This release has not been notarized by Apple. If macOS cannot verify the developer, confirm you downloaded the installer from the link above. Open **System Settings → Privacy & Security**, find the blocked item and choose **Open Anyway**. [Apple’s installation guidance](https://support.apple.com/en-us/102445)
 3. LLMBar checks for updates automatically. When a red dot appears on the dashboard icon, click it to review the update. Choose **安装更新** to install or **跳过这个版本** to dismiss this version’s reminder. Under **Settings → Software Update**, you can also check now or enable automatic download and installation.
 
-**Install from Terminal or over SSH.** Run the following line on the target Mac. It downloads V2.1.0, checks its SHA-256 digest and installs it in Applications. At the password prompt, enter the target Mac administrator’s password.
+**Install from Terminal or over SSH.** Run the following line on the target Mac. It downloads V2.1.1, checks its SHA-256 digest and installs it in Applications. At the password prompt, enter the target Mac administrator’s password.
 
 ```sh
-(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.1.0/LLMBar-V2.1.0-arm64.pkg; echo "94439fd4f94149c0ffc7588e3536c9b839a74e8ee6d5eb9b9e697fef7a2faae7  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
+(set -e; d=$(mktemp -d); cd "$d"; curl -fL --retry 2 -o LLMBar.pkg https://github.com/windycn/LLMBar/releases/download/v2.1.1/LLMBar-V2.1.1-arm64.pkg; echo "2bb28f70dab94a23c7985de9a1c7b4a7c2297e88024b518203ca62777a468478  LLMBar.pkg" | shasum -a 256 -c -; sudo /usr/sbin/installer -pkg LLMBar.pkg -target /; rm -f LLMBar.pkg; cd /; rmdir "$d")
 ```
 
 ## Send alerts to your iPhone with Bark
